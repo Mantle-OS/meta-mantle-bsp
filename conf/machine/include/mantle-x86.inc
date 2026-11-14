@@ -1,3 +1,4 @@
+## Set the following in the MACHINE conf file
 MACHINE_EXTRA_RDEPENDS:append = " udev-extraconf "
 
 include conf/machine/include/machine-base.inc
