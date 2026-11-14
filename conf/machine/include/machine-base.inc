@@ -30,6 +30,7 @@ MACHINE_FEATURES:x86:append = " \
     acpi \
 "
 
+# cuda
 # ext2
 # qvga: Machine has a QVGA (320x240) display
 

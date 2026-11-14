@@ -21,4 +21,3 @@ SERIAL_CONSOLES = "115200;ttyS0 115200;tty0"
 APPEND = " rootwait raid=noautodetect trace_clock=local quiet "
 
 IMAGE_FSTYPES += "wic iso "
-

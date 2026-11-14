@@ -4,10 +4,12 @@ LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
 SRC_URI = "git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git;protocol=https;branch=master"
-S = "${WORKDIR}/git"
+
 PV = "${LINUX_VERSION}"
 
+
 inherit pkgconfig kernel
+S = "${UNPACKDIR}/${BP}"
 
 DEPENDS += " \
     xz-native bc-native zstd-native zlib-native \
@@ -16,7 +18,7 @@ DEPENDS += " \
     openssl-native \
     util-linux-native \
     libyaml-native\
-    python3-dtschema-wrapper-native \
+    python3-dtschema-native \
 "
 
 DEPENDS:append:aarch64 = " libgcc"
