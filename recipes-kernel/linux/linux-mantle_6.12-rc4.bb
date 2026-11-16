@@ -10,5 +10,3 @@ KBUILD_DEFCONFIG:x86-64 = "mantle-x86-64_defconfig"
 SRC_URI:append = " \
     file://mantle-x86-64_defconfig;subdir=git/arch/x86/configs \
 "
-
-## dts[i]
