@@ -9,10 +9,8 @@ SERIAL_CONSOLES = "115200;ttyS0 115200;tty0"
 IMAGE_FSTYPES += "wic iso"
 
 PREFERRED_PROVIDER_virtual/xserver ?= "xserver-xorg"
-PREFERRED_PROVIDER_virtual/psplash = " plymouth"
+PREFERRED_PROVIDER_virtual/psplash = "plymouth"
 SPLASH = "plymouth"
-IMAGE_FEATURES += " splash "
-
 
 ## Linux
 APPEND = " rootwait raid=noautodetect trace_clock=local quiet "
