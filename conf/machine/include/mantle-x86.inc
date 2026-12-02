@@ -7,10 +7,14 @@ SERIAL_CONSOLE = "115200 ttyS0"
 SERIAL_CONSOLES = "115200;ttyS0 115200;tty0"
 
 IMAGE_FSTYPES += "wic iso"
+WKS_FILE = "x86-grub2-biosplusefi.wks"
+
 
 PREFERRED_PROVIDER_virtual/xserver ?= "xserver-xorg"
 PREFERRED_PROVIDER_virtual/psplash = "plymouth"
 SPLASH = "plymouth"
+
+
 
 ## Linux
 APPEND = " rootwait raid=noautodetect trace_clock=local quiet "
